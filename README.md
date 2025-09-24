@@ -1,19 +1,20 @@
-# README Template
+# README 
 
-Below is a template provided for use when building your README file for students.
+# NLP Pipeline with sklearn and spacy
 
-# Project Title
-
-Project description goes here.
+This project demonstrates how to build a comprehensive Natural Language Processing (NLP) pipeline for a machine learning task, leveraging the power of spaCy and scikit-learn. The pipeline is designed to process raw text data from start to finish, transforming it into a numerical format suitable for a machine learning model.
 
 ## Getting Started
 
-Instructions for how to get a copy of the project running on your local machine.
+Run the ipynb
 
 ### Dependencies
 
 ```
-Examples here
+scikit-learn
+pandas
+spacy
+notebook
 ```
 
 ### Installation
@@ -23,32 +24,19 @@ Step by step explanation of how to get a dev environment running.
 List out the steps
 
 ```
-Give an example here
+python -m venv {ve_name}
+pip install -r requirements.txt
+# for linux/Mac OS
+source {ve_name}/bin/activate
 ```
 
-## Testing
 
-Explain the steps needed to run any automated tests
-
-### Break Down Tests
-
-Explain what each test does and why
-
-```
-Examples here
-```
-
-## Project Instructions
-
-This section should contain all the student deliverables for this project.
 
 ## Built With
 
-* [Item1](www.item1.com) - Description of item
-* [Item2](www.item2.com) - Description of item
-* [Item3](www.item3.com) - Description of item
-
-Include all items used to build project.
+* [spacy](https://spacy.io/usage) - A modern, production-ready library for Natural Language Processing (NLP). 
+* [scikit-learn](https://scikit-learn.org/1.7/index.html) -  A versatile machine learning toolkit offering a wide range of algorithms and tools for data modeling.
+* [pandas](https://pandas.pydata.org/) - A fundamental library for data analysis and manipulation, providing powerful structures for working with tabular data.
 
 ## License
 
